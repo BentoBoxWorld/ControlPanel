@@ -10,7 +10,7 @@ controlpanel:
     not-a-gamemode-world: "&4 Impossible de trouver un mode de jeu valide."
     no-valid-panels: "&4Impossible de trouver un panneau de configuration valide.\n"
     no-valid-panels-op: "&4Impossible de trouver un panneau de configuration valide.
-      Vous devriez essayer de l'importer en utilisant /[admin] cp import"
+      Tu devrais essayer de l'importer en utilisant /[admin] cp import"
   commands:
     admin:
       help:
@@ -20,10 +20,11 @@ controlpanel:
         description: |2-
 
           importe les panneaux de contrôle de [file]
-        confirmation: Veuillez confirmer que vous souhaitez supprimer les panneaux
-          de contrôle existants de [gamemode] et importez des panneaux de contrôle
+        confirmation: Confirme que tu souhaites supprimer les panneaux
+          de contrôle existants de [gamemode] et importer des panneaux de contrôle
           depuis [file]
     help:
+      parameters: ""
       description: |2-
 
         ouvre le panneau de configuration
