@@ -1,29 +1,22 @@
 ---
 controlpanel:
   messages:
-    import-count: " [number] panneaux de commande importés."
-    control-panels-wiped: "&2 Tous les panneaux de contrôle de [gamemode] ont été
-      retirés"
+    import-count: "[number] panneaux de contrôle importés"
+    control-panels-wiped: "&2 Tous les panneaux de contrôle de [gamemode] ont été supprimés"
   errors:
-    no-load: "&4Impossible de charger le fichier [file]: [message]"
-    no-file: "&4Fichier [file] manquant"
+    no-load: "&4 Impossible de charger le fichier [file] : [message]"
+    no-file: "&4 Fichier [file] manquant"
     not-a-gamemode-world: "&4 Impossible de trouver un mode de jeu valide."
-    no-valid-panels: "&4Impossible de trouver un panneau de configuration valide.\n"
-    no-valid-panels-op: "&4Impossible de trouver un panneau de configuration valide.
-      Vous devriez essayer de l'importer en utilisant /[admin] cp import"
+    no-valid-panels: "&4 Aucun panneau de contrôle valide trouvé."
+    no-valid-panels-op: "&4 Aucun panneau de contrôle valide trouvé. Essaie de l'importer avec /[admin] cp import"
   commands:
     admin:
       help:
-        description: affiche les commandes d'aide de l'administrateur
+        description: "affiche l'aide des commandes admin"
       import:
-        parameters: "[overwrite]"
-        description: |2-
-
-          importe les panneaux de contrôle de [file]
-        confirmation: Veuillez confirmer que vous souhaitez supprimer les panneaux
-          de contrôle existants de [gamemode] et importez des panneaux de contrôle
-          depuis [file]
+        parameters: "[file-name] - Nom du fichier à importer. Sans nom, le modèle par défaut est importé."
+        description: "importe les panneaux de contrôle depuis [file]"
+        confirmation: "Confirme que tu veux supprimer les panneaux de contrôle existants de [gamemode] et importer ceux de [file]"
     help:
-      description: |2-
-
-        ouvre le panneau de configuration
+      parameters: ""
+      description: "ouvre le panneau de contrôle"
