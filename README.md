@@ -3,7 +3,7 @@
 <!-- BentoBox stats badges: https://download.bentobox.world/admin (Badges tab) -->
 [![Servers](https://download.bentobox.world/badge/ControlPanel/servers.svg)](https://download.bentobox.world/) [![Popularity](https://download.bentobox.world/badge/ControlPanel/rank.svg)](https://download.bentobox.world/) [![Downloads](https://download.bentobox.world/badge/ControlPanel/downloads.svg)](https://download.bentobox.world/) [![Minecraft](https://download.bentobox.world/badge/ControlPanel/mc.svg)](https://download.bentobox.world/)
 
-[![Discord](https://img.shields.io/discord/272499714048524288.svg?logo=discord)](https://discord.bentobox.world)
+[![Discord](https://discord.com/api/guilds/272499714048524288/widget.png?style=shield)](https://discord.bentobox.world)
 [![Build Status](https://ci.codemc.io/buildStatus/icon?job=BentoBoxWorld/ControlPanel)](https://ci.codemc.io/job/BentoBoxWorld/job/ControlPanel/)
 
 Give your players a slick, clickable GUI menu to run their most-used island commands — no typing required. ControlPanel is a [BentoBox](https://github.com/BentoBoxWorld/BentoBox) addon that lets server admins build fully customizable control panels using a simple YAML file.
